@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url("Music.jpg")no-repeat center center fixed;
+  background-size: contain;  /* 🔹 show full image */
+  background-color: black;   /* 🔹 fill gaps with black */
+  color: white;
+  text-align: center;
+  
+  padding: 40px;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; 
+  left: 0; 
+  right: 0; 
+  bottom: 0;
+  background: rgba(0,0,0,0.5);  /* Dark overlay */
+  z-index: -1;
+}
+
+.player {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 15px;
+  width: 350px;
+  margin: auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.controls button {
+  background: #fff;
+  color: #333;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.controls button:hover {
+  background: #ddd;
+}
+
+.volume {
+  margin: 15px 0;
+}
+
+#volumeControl {
+  width: 80%;
+}
+
+.playlist {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.playlist ul {
+  list-style: none;
+  padding: 0;
+}
+
+.playlist li {
+  padding: 8px;
+  background: rgba(255,255,255,0.1);
+  margin: 5px 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.playlist li.active {
+  background: #fff;
+  color: #333;
+  font-weight: bold;
+}

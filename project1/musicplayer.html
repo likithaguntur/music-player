@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="musicplayer.css">
+</head>
+<body>
+  <div class="player">
+    <h2>🎶 My Music Player 🎶</h2>
+    
+    <!-- Audio element -->
+    <audio id="audio" preload="metadata"></audio>
+    
+    <!-- Controls -->
+    <div class="controls">
+      <button id="prev">⏮ Prev</button>
+      <button id="play">▶ Play</button>
+      <button id="pause">⏸ Pause</button>
+      <button id="next">⏭ Next</button>
+    </div>
+
+    <!-- Volume Control -->
+    <div class="volume">
+      <label for="volumeControl">🔊 Volume</label>
+      <input type="range" id="volumeControl" min="0" max="1" step="0.1" value="1">
+    </div>
+
+    <!-- Playlist -->
+    <div class="playlist">
+      <h3>Playlist</h3>
+      <ul id="songList"></ul>
+    </div>
+  </div>
+  
+  <script src="musicplayer.js"></script>
+</body>
+</html>
